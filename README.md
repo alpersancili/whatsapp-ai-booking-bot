@@ -56,7 +56,19 @@ python3 n8n/build.py n8n/clients/my-clinic.json system_prompt.md n8n/out-free
 Import the generated JSON into n8n, attach credentials (WhatsApp token, Gemini key, Google Calendar, Gmail) and publish. `n8n/clients/` and `n8n/out*/` are git-ignored because they hold secrets.
 
 ## Stack
-n8n · Docker · Caddy · Oracle Cloud Always Free · Meta WhatsApp Cloud API · Google Gemini · Google Calendar API · Gmail API · Python · MacroDroid
+| Area | Technology |
+|---|---|
+| Automation engine | n8n (self-hosted), n8n AI Agent node, Code nodes (JavaScript) |
+| Messaging | Meta WhatsApp Cloud API (Graph API v21), webhooks, message templates |
+| AI | Google Gemini (free tier), per-phone chat memory, tool calling |
+| Calendar and email | Google Calendar API, Gmail API (OAuth2) |
+| Hosting | Oracle Cloud Always Free VM (Ubuntu 24.04), Docker Compose, Caddy (automatic HTTPS), sslip.io |
+| Code | Python (workflow generator `build.py`), JSON configs, prompt engineering (`system_prompt.md`) |
+| Missed call | MacroDroid (Android) SMS with a wa.me link |
+| Security | Meta System User token, secrets kept out of git, privacy policy page |
+
+## Built with Claude Code
+I built this project together with [Claude Code](https://claude.com/claude-code), Anthropic's AI coding agent. It helped me design the flow, write the Python workflow generator and the agent prompt, set up the Oracle server with Docker and Caddy, connect Meta and Google, and debug the live bot from its execution logs. I made the product decisions, tested every flow on my phone and kept my keys and passwords in my own hands.
 
 ## Limits
 - The missed-call SMS needs an Android phone at the clinic (iPhones can't auto-text). Landlines need call forwarding to a voice number (paid).
