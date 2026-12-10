@@ -1,0 +1,26 @@
+{
+  "slug": "bayfront-dental",
+  "business_name": "Bayfront Dental",
+  "timezone": "America/New_York",
+  "default_language": "en",
+  "clinic_phone": "+15550001111",
+  "address": "12 Harbor St",
+  "owner_phone": "+15550002222",
+  "slot_minutes": 30,
+  "appointment_types": ["Checkup and cleaning", "Consultation (new patient or general)", "Invisalign consult", "Emergency / tooth pain"],
+  "business_hours": {"Monday": "9:00 AM - 5:00 PM", "Tuesday": "9:00 AM - 5:00 PM", "Wednesday": "9:00 AM - 5:00 PM", "Thursday": "9:00 AM - 5:00 PM", "Friday": "9:00 AM - 5:00 PM", "Saturday": "Closed", "Sunday": "Closed"},
+  "services": ["general dentistry", "cleanings", "implants", "Invisalign", "cosmetic"],
+  "prices": {},
+  "faqs": [{"q": "Do you take new patients?", "a": "Yes."}],
+  "confirmation_enabled": false,
+
+  "n8n_base_url": "https://YOUR-N8N-DOMAIN",
+  "webhook_secret": "change-me-to-a-long-random-string",
+  "wa_phone_number_id": "META_PHONE_NUMBER_ID",
+  "wa_verify_token": "change-me-too",
+  "wa_opener_template": "missed_call_opener",
+  "wa_owner_template": "owner_alert",
+  "wa_template_language": "en",
+  "google_calendar_id": "primary",
+  "ring_seconds": 20
+}

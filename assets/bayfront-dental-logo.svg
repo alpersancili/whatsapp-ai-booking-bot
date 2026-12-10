@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+<rect width="640" height="640" fill="#0E7C86"/>
+<path d="M320 150c-40-30-120-40-150 20-25 50 5 110 20 170 15 60 20 150 60 150 35 0 30-110 70-110s35 110 70 110c40 0 45-90 60-150 15-60 45-120 20-170-30-60-110-50-150-20z" fill="#fff"/>
+<text x="320" y="595" font-family="Helvetica,Arial" font-size="52" font-weight="700" fill="#fff" text-anchor="middle">Bayfront Dental</text>
+</svg>

@@ -1,0 +1,10 @@
+# real client configs and generated workflows contain secrets
+n8n/clients/*
+!n8n/clients/.gitkeep
+n8n/out/
+n8n/out-free/
+.env
+.DS_Store
+__pycache__/
+promo.md
+proof/
